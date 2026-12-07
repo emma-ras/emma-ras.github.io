@@ -1,11 +1,25 @@
 ---
-title: "emma-ras.github.io"
+title: "Emma Rasmussen"
+image: media/headshot.jpeg
+toc: false
+about: 
+  template: jolla
+  image-shape: round
+  image-width: 17em
+  links:
+  - text: LinkedIn
+    href: https://www.linkedin.com/in/emmarasmussen/
+  - text: GitHub
+    href: https://github.com/emma-ras
+  - text: Email
+    href: mailto:emmarasmussen@bren.ucsb.edu
 ---
 
-gitThis is a Quarto website.
+Welcome to my website!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+- Currently: Graduate Student at UCSB Bren School of Environmental Science
 
 ```{r}
-1 + 1
+
+  
 ```
