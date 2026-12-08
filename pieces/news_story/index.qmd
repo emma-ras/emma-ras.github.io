@@ -11,7 +11,7 @@ author:
 date: 12-08-2026
 categories: [Waste Management, News, Science Communication]
 citation:
-  url: https://emma-ras.github.io/blog/news_story/
+  url: https://emma-ras.github.io/pieces/news_story/
 image: recycle_bin.png
 draft: false
 ---
@@ -20,50 +20,35 @@ draft: false
 ![Recycling access is proven to influence consumption habits, such as increased shopping.](online_shopping.png){fig-alt="A person struggles to hold a tall stack of four cardboard boxes, blocking their face."}
 :::
 
-Recycling programs have been disproven as a panacea to overconsumption, new evidence finds. A study from UCSB researchers found areas with access to recycling produced 10 percent more trash in their garbage bins. 
+Recycling programs have been disproven as a panacea to overconsumption, new evidence finds. A study from UCSB researchers found areas with access to recycling produced 10 percent more trash in their garbage bins.
 
-Experts theorized recycling access may increase shopping habits. Jason Maier, Roland Geyer, and Douglas Steigerwald, researchers from UCSB’s environmental science and economics departments, sought to find out how much a recycling program impacts consumption. 
+Experts theorized recycling access may increase shopping habits. Jason Maier, Roland Geyer, and Douglas Steigerwald, researchers from UCSB’s environmental science and economics departments, sought to find out how much a recycling program impacts consumption.
 
-The team compared trash from neighborhoods in North Carolina over 21 years, the only observable difference — who had recycling and who did not. Their findings, published in Resources, Conservation, and Recycling, support the need to pair recycling programs with waste reduction policies. 
+The team compared trash from neighborhoods in North Carolina over 21 years, the only observable difference — who had recycling and who did not. Their findings, published in Resources, Conservation, and Recycling, support the need to pair recycling programs with waste reduction policies.
 
-“First, there is evidence that consumers experience a ‘warm glow’ from pro environmental behavior and that this can affect consumption decisions,” said Maier and his team.  
+“First, there is evidence that consumers experience a ‘warm glow’ from pro environmental behavior and that this can affect consumption decisions,” said Maier and his team.
 
 “Secondly, it has been noted anecdotally that the plastics industry considers recycling to be a ‘guilt eraser’ that allows consumers to purchase single-use plastic products without concern about waste generation.”
 
-The findings could have profound impacts on our landfills. To the conscientious consumer, ‘being wasteful’ causes a moral dilemma resulting in recycling programs functioning akin to a catholic confession. For the sin of online shopping, absolve yourself by recycling the box. 
+The findings could have profound impacts on our landfills. To the conscientious consumer, ‘being wasteful’ causes a moral dilemma resulting in recycling programs functioning akin to a catholic confession. For the sin of online shopping, absolve yourself by recycling the box.
 
-Imagine a household that orders 10 Amazon packages a month. If that same household had recycling access they would buy an 11th. Now expand those habits to all products (the majority of which are not recyclable) and all neighborhoods with recycling.  
+Imagine a household that orders 10 Amazon packages a month. If that same household had recycling access they would buy an 11th. Now expand those habits to all products (the majority of which are not recyclable) and all neighborhoods with recycling.
 
-The study does not claim that we should abandon our blue bins altogether, rather, they must be implemented alongside the rest of the ‘three Rs’ –  reduce, reuse and recycle –  where recycling aptly occupies the bottom. The team suggests policy beyond education campaigns to change throw away culture. 
+The study does not claim that we should abandon our blue bins altogether, rather, they must be implemented alongside the rest of the ‘three Rs’ – reduce, reuse and recycle – where recycling aptly occupies the bottom. The team suggests policy beyond education campaigns to change throw away culture.
 
 For consumer changes, lawmakers could make garbage bins smaller or change how landfills charge customers from per weight to per bag fees. Upstream policy can target the making of products themselves through mechanisms like recycled content mandates or single use product taxes. No matter the strategy, tracking waste is essential to monitor and evaluate the intervention on consumer habits.
 
-The North Carolina Department of Environmental and Natural Resources (NCDENR) has required all municipalities to report residential and commercial waste since 1999, enabling the researchers to analyze real world disposal habits. This type of experiment is commonly referred to as a ‘natural experiment’. 
+The North Carolina Department of Environmental and Natural Resources (NCDENR) has required all municipalities to report residential and commercial waste since 1999, enabling the researchers to analyze real world disposal habits. This type of experiment is commonly referred to as a ‘natural experiment’.
 
-The researchers used a method to isolate the average impact of recycling access alone on the amount of garbage produced, called difference in difference. The goal is to hold all other factors such as income, property value or political affiliation as equal as possible. To do so, trends in individual communities themselves are examined. The within area  changes are then compared between areas with and without recycling programs. The before and after in these vastly different communities should show parallel lines, indicating that patterns of shopping and disposal were consistent trends. These lines break apart when the communities that have recycling show an increase that jumps when their access to recycling begins. 
+The researchers used a method to isolate the average impact of recycling access alone on the amount of garbage produced, called difference in difference. The goal is to hold all other factors such as income, property value or political affiliation as equal as possible. To do so, trends in individual communities themselves are examined. The within area changes are then compared between areas with and without recycling programs. The before and after in these vastly different communities should show parallel lines, indicating that patterns of shopping and disposal were consistent trends. These lines break apart when the communities that have recycling show an increase that jumps when their access to recycling begins.
 
 Now that the numbers exist to back up the long held theory, the team said, “More research on the relationship between downstream recycling and upstream material consumption is necessary so that recycling can meet its full environmental potential.”
 
 ::: {style="float: left; width: 40%; margin: 0 1.5em; 1em 0"}
-![Areas with access to recycling programs produced 10% more trash than those without.](recycle_bin.png){fig-alt="A person struggles to hold a tall stack of four cardboard boxes, blocking their face."} 
+![Areas with access to recycling programs produced 10% more trash than those without.](recycle_bin.png){fig-alt="A person struggles to hold a tall stack of four cardboard boxes, blocking their face."}
 :::
 
-**Based on:**
-Maier, J., Geyer, R., & Steigerwald, D. G. (2023). Curbside recycling increases household consumption. *Resources, Conservation and Recycling, 199*, Article 107271. <https://doi.org/10.1016/j.resconrec.2023.107271>
+**Based on:** Maier, J., Geyer, R., & Steigerwald, D. G. (2023). Curbside recycling increases household consumption. *Resources, Conservation and Recycling, 199*, Article 107271. <https://doi.org/10.1016/j.resconrec.2023.107271>
 
 ::: {style="clear: both;"}
 :::
-
-
-
-
-
-
-
-
-
-
-
-
-
-

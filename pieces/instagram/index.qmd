@@ -13,7 +13,7 @@ author:
 date: 12-08-2026
 categories: [Waste Management, Social Media]
 citation:
-  url: https://emma-ras.github.io/blog/instagram/
+  url: https://emma-ras.github.io/pieces/instagram/
 image: instagram_image.png
 draft: false
 ---
