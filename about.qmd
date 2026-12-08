@@ -1,9 +1,27 @@
 ---
 title: "About"
+image: media/headshot.jpeg
+about:
+  template: trestles
+  image-shape: rectangle
+  image-width: 17em
 ---
 
-About this site
+**Myself**
 
-```{r}
-1 + 1
+I love to talk trash — and compost and recycling. My fluency extends to Spanish, R Shiny, Github, Python and SQL. I graduated from the University of Oregon with a Bachelors of Science in Environmental Science and minors in Spanish and Biology (2019).
+
+**My work**
+
+I earned honors defending my undergraduate thesis in the department of Evolutionary Biology and Ecology. Fascinated by overconsumption, I applied my scientific background to the waste management industry
+
+As a Sustainability Coordinator for GreenWaste Recovery, I managed carbon emissions reporting and internal sustainability goals. I advanced to Sustainability and Communications Analyst, where I implemented regulations such as California Senate Bill 1383.
+
+I went on to pursue my personal goals of Spanish language development and cultural immersion in Spain, where I worked as an English language teaching assistant for two years.
+
+**My interests**
+
+Working hands-on with systemic design in waste reduction fueled my curiosity for the policies that shape innovation in business. I am focused on translating science into decision making to create equitable change. I aspire to apply my specializations in Business and Sustainability and Environmental Policy to develop creative strategies that support a circular economy.
+
+```{}
 ```

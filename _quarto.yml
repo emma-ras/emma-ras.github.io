@@ -3,20 +3,21 @@ project:
   output-dir: docs
 
 website: 
-  title: "emma-ras.github.io"
+  title: "Emma Rasmussen"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - projects.qmd
+      - pieces.qmd 
+      - publications.qmd 
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
-
+    page-layout: full
 editor: visual
 
