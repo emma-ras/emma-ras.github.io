@@ -1,0 +1,41 @@
+---
+title: "How much plastic has ever existed?"
+format:
+  html:
+    css: style.css
+description: "LinkedIn post"
+author:
+  - name: Emma Rasmussen
+    url: https://emma-ras.github.io/
+    orcid: 0000-0002-5300-3075
+    affiliation: Science Advances
+    affiliation-url: https://www.science.org/doi/10.1126/sciadv.1700782
+date: 12-08-2026
+categories: [Waste Management, Social Media]
+citation:
+  url: https://emma-ras.github.io/pieces/linkedin/
+image: linkedin_cover.png
+draft: false
+---
+
+::: {style="float: left; width: 40%; margin: 0 1.5em 1em 0;"}
+![A beach landscape with rolling waves and bright white clouds in a blue sky is littered with plastic entangled in sand and kelp. Bright colors of plastic products contrast the dark gray sand.](linkedin_image.png){fig-alt="A beach landscape with rolling waves and bright white clouds in a blue sky is littered with plastic entangled in sand and kelp. Bright colors of plastic products contrast the dark gray sand."}
+:::
+
+Nearly a decade later, Roland Geyer’s seminal work in 2017, Production, use, and fate of all plastics ever made, supports his career long fight to curb pollution.
+
+📈The first ever global assessment of plastic, published in Science Advance, has been downloaded nearly a million times with more than 15,000 citations.
+
+Geyer, an industrial ecologist at the Bren school and his team estimated 8.3 billion metric tons of virgin plastic was produced at the time of publication. Of that total:\
+♻️ less than 10% was recycled.\
+🗑️nearly 80% was landfilled or littered in the natural environment.
+
+Without a well-thought out management strategy, “humans are conducting a singular uncontrolled experiment on a global scale,” said Geyer.
+
+Nearly a decade later, the measurement of the problem is seeing management. In partnership with The Nature Conservancy and CalRecycle, Geyer evaluated the projected impacts of California’s landmark plastic policy, Senate Bill 54, on greenhouse gas emissions and end of life scenarios— and the cost of delayed implementation.
+
+Geyer’s work today provides important insights for lawmakers to create well-designed strategies for the wicked problem that is plastic pollution.
+
+Read the report here: Policy is Essential to Curb Plastic Pollution: The Case of California's Senate Bill 54
+
+**AI Disclosure:** No AI was used in the writing or research of this piece.

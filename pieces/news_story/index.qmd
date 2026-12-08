@@ -2,6 +2,7 @@
 title: "Your Recycling Bin Might Be Making You a Worse Environmentalist"
 format: html
 description: "***The Trash Times*** news stories based on publications."
+subtitle: "Reporting from Santa Barbara, California"
 author:
   - name: Emma Rasmussen
     url: https://samanthacsik.github.io/

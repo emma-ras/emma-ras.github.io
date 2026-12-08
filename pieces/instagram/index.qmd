@@ -17,26 +17,33 @@ citation:
 image: instagram_image.png
 draft: false
 ---
+
 ::: {.square-img style="float: left; width: 40%; margin: 0 1.5em 1em 0;"}
 ![Everyday plastic items like bottles, packaging and homegoods brightly and densely lay on top of a dark blue background illustrating the plastic in our lives.](instagram_image.png){fig-alt="Everyday plastic items like bottles, packaging and homegoods brightly and densely lay on top of a dark blue background illustrating the plastic in our lives."}
 :::
 
-How much plastic has ever existed? 
+How much plastic has ever existed?
 
-In the first ever global assessment of plastic, Roland Geyer, an industrial ecologist at the Bren school and his team estimated  8.3 billion metric tons, equivalent to *over 10,000 Golden Gate Bridges*, of new plastic had been produced since 1950. 
+In the first ever global assessment of plastic, Roland Geyer, an industrial ecologist at the Bren school and his team estimated 8.3 billion metric tons, equivalent to *over 10,000 Golden Gate Bridges*, of new plastic had been produced since 1950.
 
-Production, use, and fate of all plastics ever made published in Science Advances in 2017 found:  
-    ♻️ Less than 10% of all plastic made was recycled.\
-    🗑️Nearly 80% of all plastic made was landfilled or littered in the natural environment.
+Production, use, and fate of all plastics ever made published in Science Advances in 2017 found:\
+♻️ Less than 10% of all plastic made was recycled.\
+🗑️Nearly 80% of all plastic made was landfilled or littered in the natural environment.
 
-Nearly a decade later,  the measurement of the problem is seeing management. California finalized regulations for a landmark policy, SB54, requiring a quarter of state plastic to be reduced at the source. In his latest publication, Geyer evaluated the projected impacts and cost of delayed implementation.
+Nearly a decade later, the measurement of the problem is seeing management. California finalized regulations for a landmark policy, SB54, requiring a quarter of state plastic to be reduced at the source. In his latest publication, Geyer evaluated the projected impacts and cost of delayed implementation.
 
 His work continues to provide data for lawmakers to create well-designed strategies for the wicked problem that is plastic pollution.\
 #SB54 #plasticpollution #recycling #sourcereduction
 
-::: {style="clear: both;"}
+**AI Disclosure:** No AI was used in the writing or research of this piece.
+
+::: {.square-img layout-ncol="3"}
+![Alt Text: A beach landscape with rolling waves and bright white clouds in a blue sky is littered with plastic entangled in sand and kelp. Bright colors of plastic products contrast the dark gray sand.](linkedin_image.png){fig-alt="A beach landscape with rolling waves and bright white clouds in a blue sky is littered with plastic entangled in sand and kelp. Bright colors of plastic products contrast the dark gray sand. "}
+
+![Alt Text: Pollution densly litters the water covering the shoreline and seeping below the surface.](plastic_ocean.png){fig-alt="Pollution densly litters the water covering the shoreline and seeping below the surface."}
+
+![Alt Text: Under the water, a white plastic bag floats, reflecting onto the surface above.](plastic_bag.png){fig-alt="Under the water, a white plastic bag floats, reflecting onto the surface above"}
 :::
 
-
-
-
+::: {style="clear: both;"}
+:::
