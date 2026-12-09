@@ -1,0 +1,57 @@
+---
+title: "The Penguins Do Not Care"
+format:
+  html:
+    css: style.css
+description: "A queer ecology poem"
+author:
+  - name: Emma Rasmussen
+    url: https://emma-ras.github.io/
+    orcid: 0000-0002-5300-3075
+   # affiliation: Science Advances
+   # affiliation-url: https://www.science.org/doi/10.1126/sciadv.1700782
+date: 12-08-2026
+categories: [Creative, Poetry]
+citation:
+  url: https://emma-ras.github.io/pieces/poem/
+image: penguins.png
+draft: false
+---
+
+a bonded pair of male chinstrap penguins\
+  &ensp;  (oblivious to the spectacle)\
+their parenthood and mating rituals hatched debate\
+far beyond their enclosure at the Central Park Zoo\
+
+an intersex butterfly\
+  &ensp;  (oblivious to the joy they bring laymen & lepidopterists alike)\
+flutters by unable to see\
+their wings are not mirrors\
+but two quilts of distinct patterns\
+stitched together at the seam\
+the butterflies do not care\
+
+a towering praying mantis\
+  &ensp;  (oblivious to flaws of femininity)\
+dwarfs and consumes her mate\
+providing for her young, maintaining her strength\
+*he approached her, after all*\
+the praying mantises do not care\
+
+a bonobo – human kin\
+  &ensp; (oblivious to reasons to abstain)\
+seeks pleasure shamelessly\
+from whom ever she pleases, male or female\
+breeding or bliss or both\
+the bonobos do not care\
+
+the penguins could not conceive changing\
+what use is an artificial concession inside an artificial cage\
+  &ensp;  to anger\
+  &ensp;  to fear\
+  &ensp;  to shame\
+far beyond their enclosure at the Central Park Zoo\
+
+a human existing\
+no longer bound by unnatural limits\
+  &ensp;  (preoccupied with being alive)\

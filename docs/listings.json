@@ -1,11 +1,19 @@
 [
   {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/bel/index.html",
+      "/projects/impact_project/index.html"
+    ]
+  },
+  {
     "listing": "/pieces.html",
     "items": [
       "/pieces/news_story/index.html",
       "/pieces/nonfiction_story/index.html",
       "/pieces/instagram/index.html",
-      "/pieces/linkedin/index.html"
+      "/pieces/linkedin/index.html",
+      "/pieces/poem/index.html"
     ]
   }
 ]

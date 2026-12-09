@@ -3,7 +3,7 @@ title: "Anaerobic Digestion"
 format:
   html:
     css: style.css
-description: "Non-fiction Story"
+description: "Non-fiction story"
 author:
   - name: Emma Rasmussen
     url: https://emma-ras.github.io/

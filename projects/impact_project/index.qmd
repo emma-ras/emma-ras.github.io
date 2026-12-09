@@ -1,0 +1,27 @@
+---
+title: "Tourism in the Bay of Kotor, Montenegro: Sustainable Management Strategies"
+format:
+  html:
+    css: style.css
+description: "Bren Impact Project"
+author:
+  - name: Emma Rasmussen
+    url: https://emma-ras.github.io/
+    orcid: 0000-0002-5300-3075
+   # affiliation: Science Advances
+   # affiliation-url: https://www.science.org/doi/10.1126/sciadv.1700782
+date: 12-08-2026
+categories: [Policy, Research]
+citation:
+  url: https://emma-ras.github.io/pieces/impact_project/
+image: cruiseship.png
+draft: false
+---
+
+The Bay of Kotor in Montenegro is a UNESCO World Heritage site that has faced increasing environmental and social pressure driven by the expansion of cruise ship tourism. In recent years, the historic town of Kotor has experienced a dramatic increase in cruise ship traffic, bringing negative social and environmental externalities. This project will evaluate the impact of tourism in Kotor and develop feasible management strategies to optimize the relationship between environmental impact and socioeconomic benefit. Management strategies will be informed by socioeconomic and environmental models.
+
+A critical piece of this project includes understanding how local businesses in Kotor experience and depend on cruise tourism. By balancing environmental protection with economic and social considerations, the proposed strategies seek to center equitable outcomes for local communities and enhance residents’ quality of life while maintaining the long-term viability of the tourism sector. As global tourism continues to expand and place increasing pressure on natural and social systems, this project aims to develop evidence-based sustainable tourism models that can be applied to destinations worldwide.
+
+**Group Members:**Shey Dorji , Carrie Dungan , Emma Rasmussen , Tiffany Sun\
+**Faculty Advisors:**Joan Dudney\
+**Clients:**Institute of Marine Biology, University of Montenegro\
