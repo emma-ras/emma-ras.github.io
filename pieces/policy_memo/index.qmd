@@ -1,5 +1,16 @@
 ---
-title: "index"
-format: html
+title: "Policy Memo"
+format:
+  html:
+    css: style.css
+description: "Policy Memo"
+author:
+  - name: Emma Rasmussen
+    url: https://emma-ras.github.io/
+    orcid: 0000-0002-5300-3075
+    affiliation: Science Advances
+    affiliation-url: https://www.science.org/doi/10.1126/sciadv.1700782
+date: 12-08-2026
+categories: [Climate Change, Policy]
 ---
 

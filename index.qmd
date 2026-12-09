@@ -15,17 +15,4 @@ about:
     href: mailto:emmarasmussen@bren.ucsb.edu
 ---
 
-**Who:** Graduate Student at UCSB Bren School of Environmental Science
-
-**What:** Highlight reel of my work thus far
-
-**When:** Graduating June 2027
-
-**Where:** California
-
-**Why:** Jobs
-
-```{r}
-
-  
-```
+**Emma Rasmussen** (she/her) *Graduate Student at UCSB Bren School of Environmental Science*
