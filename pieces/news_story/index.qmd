@@ -1,7 +1,7 @@
 ---
 title: "Your Recycling Bin Might Be Making You a Worse Environmentalist"
 format: html
-description: "A news stories based on a publication"
+description: "A news story based on a publication"
 subtitle: "***The Trash Times*** Reporting from Santa Barbara, California"
 author:
   - name: Emma Rasmussen
@@ -10,7 +10,7 @@ author:
     affiliation: Resources, Conservation and Recycling
     affiliation-url: https://doi.org/10.1016/j.resconrec.2023.107271
 date: 12-08-2026
-categories: [Waste Management, News, Science Communication]
+categories: [Waste Management, Science Communication]
 citation:
   url: https://emma-ras.github.io/pieces/news_story/
 image: recycle_bin.png
