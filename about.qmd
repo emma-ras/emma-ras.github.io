@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: media/headshot.jpeg
+image: media/headshot.png
 about:
   template: trestles
   image-shape: rectangle
@@ -9,7 +9,7 @@ about:
 
 **Myself**
 
-I love to talk trash — and compost and recycling. My fluency extends to Spanish, R Shiny, Github, Python and SQL. I graduated from the University of Oregon with a Bachelors of Science in Environmental Science and minors in Spanish and Biology (2019).
+I love to talk trash — and compost and recycling. My fluency extends to Spanish, R Shiny and Github. I graduated from the University of Oregon with a Bachelors of Science in Environmental Science and minors in Spanish and Biology (2019).
 
 **My work**
 
@@ -23,5 +23,5 @@ I went on to pursue my personal goals of Spanish language development and cultur
 
 Working hands-on with systemic design in waste reduction fueled my curiosity for the policies that shape innovation in business. I am focused on translating science into decision making to create equitable change. I aspire to apply my specializations in Business and Sustainability and Environmental Policy to develop creative strategies that support a circular economy.
 
-```{}
+```         
 ```

@@ -1,10 +1,10 @@
 ---
 #title: "Emma Rasmussen"
-image: media/headshot.jpeg
+image: media/headshot.png
 toc: false
 about: 
   template: jolla
-  image-shape: round
+  image-shape: rectangle
   image-width: 17em
   links:
   - text: LinkedIn
@@ -15,4 +15,4 @@ about:
     href: mailto:emmarasmussen@bren.ucsb.edu
 ---
 
-**Emma Rasmussen** (she/her) *Graduate Student at UCSB Bren School of Environmental Science*
+**Emma Rasmussen** (she/her) *Masters Student, UCSB Bren School of Environmental Science*
