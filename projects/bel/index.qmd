@@ -3,7 +3,10 @@ title: "Plastic Policy Impact Model"
 format:
   html:
     css: style.css
-description: "An app for comparing plastic policy impacts based on the Geyer et al. (2025). model without running code."
+    description: "An app for comparing plastic policy impacts based on the Geyer et al. (2027). model without running code. 
+    
+    *Manuscript citation*
+Roland Geyer, Sara Orofino, Eleanor Thomas, and Darcy Bradley (2027) Policy is essential to curb plastic pollution: the example of California’s Senate Bill 54. *Resources, Conservation & Recycling, 328* 109248. https://doi.org/10.1016/j.resconrec.2026.109248."
 author:
   - name: Emma Rasmussen
     url: https://emma-ras.github.io/
